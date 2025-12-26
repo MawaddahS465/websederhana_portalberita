@@ -1,0 +1,3 @@
+Untuk menjalankan project Portal Berita ini, pindahkan folder miniblog ke C:\xampp\htdocs\,lalu jalankan Apache dan MySQL melalui XAMPP. 
+Buka http://localhost/phpmyadmin, buat database bernama portal_berita, kemudian import file portal_berita.sql. Pastikan config.php sudah terhubung ke database dengan mysqli_connect("localhost","root","", "portal_berita"). 
+Setelah itu, akses http://localhost/miniblog/ untuk membuka halaman utama portal berita, dan buka http://localhost/miniblog/login.php untuk masuk sebagai admin; jika login berhasil, Anda akan diarahkan ke halaman dashboard untuk mengelola isi portal.
